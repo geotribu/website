@@ -134,7 +134,7 @@ Maintenant, créons un shéma nommé `ign` qui stockera toutes nos données.
 CREATE SCHEMA ign;
 ```
 
-Les données provenant d'un `FDW` sont stockées dans des objets nommées `tables étrangères`. Il existe une commande [`IMPORT FOREIGN SCHEMA`](https://docs.postgresql.fr/10/sql-importforeignschema.html) mais que l'on utilisera pas ici pour éviter d'importer **l'ensemble** des données contenues sur <https://data.geopf.fr/>. Donc on s'arme de courage et on se prépare a traiter les 54 tables de la bdtopo individuellement. Attention a bien utiliser le type de géométrie d'origine.
+Les données provenant d'un `FDW` sont stockées dans des objets nommées `tables étrangères`. Il existe une commande [`IMPORT FOREIGN SCHEMA`](https://docs.postgresql.fr/10/sql-importforeignschema.html) mais que l'on utilisera pas ici pour éviter d'importer **l'ensemble** des données contenues sur <https://data.geopf.fr/>. Donc on s'arme de courage et on se prépare a traiter les 54 tables de la bdtopo individuellement. Attention à bien utiliser le type de géométrie d'origine.
 
 Consulter une `table étrangère` c'est requêter la données source, qui nous ramène ici au même problème que de consulter le flux directement. On va donc créer une `vue matérialisée` (et donc avec les données écrites sur disque contrairement a une simple `vue`) sur la `table étrangère` qui servira de tampon pour la consultation de la donnée, et que l'on pourra indexer spatialement et reprojeter en 2154.
 
