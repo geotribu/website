@@ -270,7 +270,7 @@ Pour raffraichir nos 54 vues matérialisée et donc la donnée, il ne suffira pl
 CALL ign.bdtopo_maj();
 ```
 
-Attention ça peut prendre 1 ou 2 heures à cette échelle, mais le flux n'est évidemment pas mit à jour sur une temporalité où cela soit pénalisant.
+Attention ça peut prendre 1 ou 2 heures à cette échelle, mais le flux n'est évidemment pas mis à jour sur une temporalité où cela soit pénalisant.
 
 On peut même imaginer un job `cron` ou `pgcron` qui lancera automatiquement ce `CALL` régulièrement (ou autre outil d'orchestration).
 
