@@ -256,7 +256,7 @@ Ici, il faudra attendre que le rafraichissement soit terminé avant qu'une autre
 
 > REFRESH MATERIALIZED VIEW ign.vm_bdtopo_arrondissements
 
-Pour permettre les transactions concurentes. Mais attention, ça ralonge le temps de refraichissement
+Pour permettre les transactions concurrentes. Mais attention, ça rallonge le temps de rafraîchissement.
 
 Et voilà, nos données issus des flux de l'IGN sur le périmètre sont consultables dans QGIS avec un temps d'affichage de ~2/3 secondes pour l'entièté de la zone. Et on a même une information dans l'infobulle sur la date de création /  dernière mise à jour de la donnée.
 
