@@ -216,7 +216,7 @@ Enfin, on va attribuer des droits à un groupe utilisateur sur la `vue matérali
 GRANT SELECT ON TABLE ign.vm_bdtopo_arrondissements TO "utilisateurs";
 ```
 
-Pour le déroulé on ne prends qu'une table qu'une table pour l'exemple mais au cazou, si certains ou certaines sont interessées, comme je suis un être humain vous trouverez à la fin de l'article le script complet pour toutes les tables.
+Pour le déroulé on ne prend qu'une table pour l'exemple mais au cazou, si certains ou certaines sont interessées, comme je suis un être humain vous trouverez à la fin de l'article le script complet pour toutes les tables.
 
 ## Création de la procédure
 
