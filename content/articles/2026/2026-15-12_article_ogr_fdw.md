@@ -112,7 +112,7 @@ Voilà.
 
 On rigole comme on peut.
 
-Pour pouvoir utiliser un `FDW` PostgreSQL a besoin d'un `foreign server` qui servira de pont entre la donnée source et la base de données. Cette commande permettant de créer ce dernier.
+Pour pouvoir utiliser un `FDW` PostgreSQL on a besoin d'un `foreign server` qui servira de pont entre la donnée source et la base de données. Cette commande permettant de créer ce dernier.
 
 - CREATE SERVER : nom qu'on veut lui donner
 - FOREIGN DATA WRAPPER : nom du FDW qu'il utilisera (donc ici ogr_fdw, le nom de l'extension une fois installée dans PostgreSQL)
