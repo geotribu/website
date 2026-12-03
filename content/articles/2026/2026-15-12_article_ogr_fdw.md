@@ -222,7 +222,7 @@ Pour le déroulé on ne prends qu'une table qu'une table pour l'exemple mais au 
 
 Nous avons une `table étrangère` qui sert de pont avec le flux `WFS`, une `vue matéralisée` qui sert pour la consultation. Il ne reste qu'à simplifier l'actualisation de tout ceci.
 
-Pour rappel, chaque consultation de la `table étrangère` va lancer un appel sur le flux. Un rafraichissement de la `vue matérialisée` va lui lancer une consultation de son script de création, et donc du `SELECT` sur la `table étrangère`. On va donc créer une précédure qui lancera le rafraichissement de l'ensemble des vues matérialisées créées.
+Pour rappel, chaque consultation de la `table étrangère` va lancer un appel sur le flux. Un rafraichissement de la `vue matérialisée` va lui lancer une consultation de son script de création, et donc du `SELECT` sur la `table étrangère`. On va donc créer une procédure qui lancera le rafraichissement de l'ensemble des vues matérialisées créées.
 
 ```sql
 CREATE OR REPLACE PROCEDURE ign.bdtopo_maj()
