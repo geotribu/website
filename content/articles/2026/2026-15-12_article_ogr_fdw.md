@@ -188,7 +188,6 @@ DROP INDEX IF EXISTS ign.idx_ign_bdtopo_arrondissements_geom;
 CREATE INDEX IF NOT EXISTS idx_ign_bdtopo_arrondissements_geom ON ign.vm_bdtopo_arrondissements USING gist (geom);
 
 COMMIT;
-END;
 ```
 
 Lors de la création de la table étrangère, il faut passer deux options spécifiques :
