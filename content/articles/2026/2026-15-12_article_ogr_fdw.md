@@ -14,10 +14,10 @@ license: default
 robots: index, follow
 tags:
   - bdtopo
-  - GDAL
-  - Postigs
-  - WFS
   - FDW
+  - GDAL
+  - PostGIS
+  - WFS
 ---
 
 # Gérer la BdTopo avec ogr FDW
