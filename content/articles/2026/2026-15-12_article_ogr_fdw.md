@@ -88,7 +88,7 @@ Puis, une fois connecté avec un compte super-utilisateur PostgreSQL sur une bas
 CREATE EXTENSION ogr_fdw;
 ```
 
-On peut aussi installer ça via pgdadmin.
+On peut aussi installer ça via `pgadmin`.
 
 ![illustration de la création de l'extension via pgdamin](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/ogr_fdw/img1_create_extension.png){: .img-center loading=lazy }
 
