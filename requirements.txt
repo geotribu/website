@@ -1,6 +1,6 @@
 # Development
 # -----------------------
-geotribu>=0.35.2,<1
+geotribu>=0.36.0,<1
 pre-commit>=4.7.0,<5
 
 # Project requirements
