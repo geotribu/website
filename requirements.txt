@@ -16,5 +16,5 @@ mkdocs-materialx[imaging]>=10.2.2,<10.3
 mkdocs-minify-plugin>=0.8.0,<0.9
 mkdocs-redirects>=1.2.3,<1.3
 mkdocs-related-content-plugin>=0.2.0
-mkdocs-rss-plugin>=1.19.0,<1.20
+mkdocs-rss-plugin>=1.20.0,<1.21
 termynal>=0.14,<1
