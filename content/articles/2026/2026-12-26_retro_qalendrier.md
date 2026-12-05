@@ -1,0 +1,64 @@
+---
+title: Le Qalendrier Geotribu 2026
+subtitle: Mème pas mal!
+authors:
+    - Antoine GUENEC
+    - Guilhem ALLAMAN
+categories:
+    - article
+comments: true
+date: 2026-12-25
+description: Rétrospective sur les entrées du Qalendrier 2026 de Geotribu.
+icon: material/emoticon-happy-outline
+image:
+license: beerware
+tags:
+    - gischat
+    - QGIS
+    - meme
+---
+
+# Retour sur le Qalendrier Geotribu 2026
+
+:calendar: Date de publication initiale : {{ page.meta.date | date_localized }}
+
+## Jour 1
+
+Ouverture d'une nouvelle édition du Qalendrier, , toujours empreinte de bonne foi bien sûr :stuck_out_tongue:
+
+Crédits à [`@gee`](https://mapstodon.space/@gee@framapiaf.org) et les [framamèmes](https://framamemes.org/) :ok_hand:
+
+![Entrée du jour 1 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/01_framameme_qalendrier_geotribu.webp){: .img-center loading=lazy }
+
+## Jour 2
+
+Et Claude par-ci, et Claude par-là... Et que j’te demande à Claude, et que j’vais voir ce que Claude en pense...  
+Nan mais qu’est-ce que vous avez tous avec Claude !? Nan mais lâchez-lui la grappe ! Foutez la paix aux Claudes nom d’un prompt !
+
+![Entrée du jour 2 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/02_attack_of_the_claude.webp){: .img-center loading=lazy }
+
+## Jour 3
+
+RDV à Lille, aux [Rencontres QGIS-fr](https://rencontres.qgis.fr/) fin mars 2027 ! Et viens-y montrer ton qimono !
+
+![Entrée du jour 3 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/03_qgitsu_lille_2027.webp){: .img-center loading=lazy }
+
+## Jour 4
+
+Ce soir c’est vendredi soir, et ce soir Boris, c’est toi le roi du GIS!
+
+![Entrée du jour 4 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/04_soiree_gisco.webp){: .img-center loading=lazy }
+
+## Jour 5
+
+L'occasion de retrouver comment contribuer à Geotribu, notamment via le site <contribuer.geotribu.fr>.
+
+Ou encore discuter dans l'agora sur matrix [avec cet article de Julien](./2026-01-03_entrez-dans-la-matrix-geotribu.md) !
+
+![Entrée du jour 5 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/05_framameme_contribution_geotribu.webp){: .img-center loading=lazy }
+
+----
+
+<!-- geotribu:authors-block -->
+
+{% include "licenses/beerware.md" %}
