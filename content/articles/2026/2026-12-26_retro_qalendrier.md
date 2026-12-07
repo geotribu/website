@@ -57,6 +57,17 @@ Ou encore discuter dans l'agora sur matrix [avec cet article de Julien](./2026-0
 
 ![Entrée du jour 5 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/05_framameme_contribution_geotribu.webp){: .img-center loading=lazy }
 
+## Jour 6
+
+Jour off! Ben quoi!? On a le droit d'être off le dimanche non?
+
+## Jour 7
+
+🎶 Loulou et boutin.
+🎶 Géo na chanel.
+
+![Entrée du jour 7 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/07_maitre_gist.png){: .img-center loading=lazy }
+
 ----
 
 <!-- geotribu:authors-block -->
