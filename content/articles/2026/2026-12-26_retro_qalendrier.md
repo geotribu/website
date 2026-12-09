@@ -68,6 +68,19 @@ Jour off! Ben quoi!? On a le droit d'être off le dimanche non?
 
 ![Entrée du jour 7 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/07_maitre_gist.png){: .img-center loading=lazy }
 
+## Jour 8
+
+Balance man, cadence Man, trace la Grass! C’est le COG man! COOLRASTER !
+
+![Entrée du jour 8 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/08_raster_rocket.jpg){: .img-center loading=lazy }
+
+## Jour 9
+
+Ton <Logiciel Client SIG Desktop avec des boutons (voire même un ruban dans sa version 4 ?) et des processus en arrière-fond> vient de planter ?
+Ne cherche pas plus loin: le suspect est parmi ceux-là !
+
+![Entrée du jour 9 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/09_usual_suspeqts.png){: .img-center loading=lazy }
+
 ----
 
 <!-- geotribu:authors-block -->
