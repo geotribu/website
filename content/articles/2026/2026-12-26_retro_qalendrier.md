@@ -81,6 +81,22 @@ Ne cherche pas plus loin: le suspect est parmi ceux-là !
 
 ![Entrée du jour 9 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/09_usual_suspeqts.png){: .img-center loading=lazy }
 
+## Jour 10
+
+Tu kiffes te casser la tête avec tes données et tes outils ? Tu seras fan du RUGISCUBE !
+
+Bientôt en boutique 😉
+
+![Entrée du jour 10 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/10_rugiscube.jpg){: .img-center loading=lazy }
+
+## Jour 11
+
+« Hey yo Double-Jay, c'est X to the Y, mate ta tire mon pote, ta tire est dans un état délabreux, même un shapefile ne voudrait pas s'y asseoir. On va y mettre des widgets QML et des écrans 11 pouces dans les portières. Aujourd'hui, on va tuner ta qaisse ! »
+
+L'occasion de se faire la main sur du QML et les possibilités de customisation sur QGIS 4 ? 🤔
+
+![Entrée du jour 11 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/11_pimp_my_georide.jpg){: .img-center loading=lazy }
+
 ----
 
 <!-- geotribu:authors-block -->
