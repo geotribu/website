@@ -278,7 +278,7 @@ Quelques métriques :
 
 - superficie : 45km * 53km
 - 200 mo de stockage disque (dont 100 pour la table bâtiments, 50 pour les zones de végétation et 35 pour les tronçons de route
--  rafraîchissement : cours de calcul
+- rafraîchissement : cours de calcul
 
 Et enfin, voici le script complet ici !
 
