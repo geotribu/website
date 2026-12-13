@@ -210,7 +210,7 @@ END
 $$;
 ```
 
-Enfin, on va attribuer des droits à un groupe utilisateur sur la `vue matéralisée` afin que ces derniers puissent la consulter dans QGIS, mais sans voir la `foreign table` associée qui restera proprété du super-utilisateur l'ayant créé uniquement.
+Question droits, attention, cette expérience m'a appris un cas assez particulier. J'ai vu un écran "not enough privileges" en utilisant l'utilisateur postres ! En effet, le rafraîchissement d'une `vue matérialisée` se fait avec les droits du propriétaire de cette dernière et non ceux de l'utilisateur en cours. Il faut donc que le propriétaire de la `vue matérialisée` ait aussi les droits sur la `table étrangère`. Enfin, on va attribuer des droits à un groupe utilisateur sur la `vue matérialisée` afin que ces derniers puissent la consulter dans QGIS, mais sans voir la `foreign table` associée qui restera propriété du super-utilisateur l'ayant créé uniquement.
 
 ```sql
 GRANT SELECT ON TABLE ign.vm_bdtopo_arrondissements TO "utilisateurs";
