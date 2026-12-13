@@ -56,7 +56,7 @@ Et si on faisait ça sur toute la bdtopo ?
 
 ![logo Outil technique](https://cdn.geotribu.fr/img/logos-icones/divers/outils.png){: .img-thumbnail-left }
 
-Sur Fenêtres, l'extension semble être disponible via StackBuilder, mais je n'ai utilisé ce truc qu'une seule fois dans ma vie il y a des années donc je n'irai pas m'aventurer à expliquer quoi que ce soit.
+Sur Windows, l'extension semble être disponible via StackBuilder, l'outil d'installation de PostgreSQL, mais je n'ai utilisé ce truc qu'une seule fois dans ma vie il y a des années donc je n'irai pas m'aventurer à expliquer quoi que ce soit.
 
 Le cas étrange du SIG sur Apple ne sera pas non plus détaillé.
 
