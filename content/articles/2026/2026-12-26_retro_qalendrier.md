@@ -97,6 +97,24 @@ L'occasion de se faire la main sur du QML et les possibilités de customisation 
 
 ![Entrée du jour 11 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/11_pimp_my_georide.jpg){: .img-center loading=lazy }
 
+## Jour 12
+
+Essayez donc dans votre browser, c’est pas du mytho !
+
+👉 <http://géomachin.fr> 👈  (géomachin.fr en http) 👀
+
+![Entrée du jour 12 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/12_geomachin.jpg){: .img-center loading=lazy }
+
+## Jour 13
+
+## Jour 14
+
+Geotribu t’aide à concocter ta liste de Noël 🎁 !
+
+Ne rate pas la boite de jeu Raster Quizz. (Inclus le Tiff de la mort)
+
+![Entrée du jour 14 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/14_raster_quizz.png){: .img-center loading=lazy }
+
 ----
 
 <!-- geotribu:authors-block -->
