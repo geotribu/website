@@ -66,20 +66,20 @@ Jour off! Ben quoi!? On a le droit d'être off le dimanche non?
 🎶 Loulou et boutin.
 🎶 Géo na chanel.
 
-![Entrée du jour 7 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/07_maitre_gist.png){: .img-center loading=lazy }
+![Entrée du jour 7 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/07_maitre_gist.webp){: .img-center loading=lazy }
 
 ## Jour 8
 
 Balance man, cadence Man, trace la Grass! C’est le COG man! COOLRASTER !
 
-![Entrée du jour 8 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/08_raster_rocket.jpg){: .img-center loading=lazy }
+![Entrée du jour 8 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/08_raster_rocket.webp){: .img-center loading=lazy }
 
 ## Jour 9
 
 Ton <Logiciel Client SIG Desktop avec des boutons (voire même un ruban dans sa version 4 ?) et des processus en arrière-fond> vient de planter ?
 Ne cherche pas plus loin: le suspect est parmi ceux-là !
 
-![Entrée du jour 9 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/09_usual_suspeqts.png){: .img-center loading=lazy }
+![Entrée du jour 9 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/09_usual_suspeqts.webp){: .img-center loading=lazy }
 
 ## Jour 10
 
@@ -87,7 +87,7 @@ Tu kiffes te casser la tête avec tes données et tes outils ? Tu seras fan du R
 
 Bientôt en boutique 😉
 
-![Entrée du jour 10 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/10_rugiscube.jpg){: .img-center loading=lazy }
+![Entrée du jour 10 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/10_rugiscube.webp){: .img-center loading=lazy }
 
 ## Jour 11
 
@@ -95,7 +95,7 @@ Bientôt en boutique 😉
 
 L'occasion de se faire la main sur du QML et les possibilités de customisation sur QGIS 4 ? 🤔
 
-![Entrée du jour 11 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/11_pimp_my_georide.jpg){: .img-center loading=lazy }
+![Entrée du jour 11 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/11_pimp_my_georide.webp){: .img-center loading=lazy }
 
 ## Jour 12
 
@@ -103,7 +103,7 @@ Essayez donc dans votre browser, c’est pas du mytho !
 
 👉 <http://géomachin.fr> 👈  (géomachin.fr en http) 👀
 
-![Entrée du jour 12 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/12_geomachin.jpg){: .img-center loading=lazy }
+![Entrée du jour 12 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/12_geomachin.webp){: .img-center loading=lazy }
 
 ## Jour 13
 
@@ -113,7 +113,7 @@ Geotribu t’aide à concocter ta liste de Noël 🎁 !
 
 Ne rate pas la boite de jeu Raster Quizz. (Inclus le Tiff de la mort)
 
-![Entrée du jour 14 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/14_raster_quizz.png){: .img-center loading=lazy }
+![Entrée du jour 14 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/14_raster_quizz.webp){: .img-center loading=lazy }
 
 ----
 
