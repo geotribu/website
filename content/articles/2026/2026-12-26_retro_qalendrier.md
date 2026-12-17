@@ -63,8 +63,8 @@ Jour off! Ben quoi!? On a le droit d'être off le dimanche non?
 
 ## Jour 7
 
-🎶 Loulou et boutin.
-🎶 Géo na chanel.
+:notes: Loulou et boutin.
+:notes: Géo na chanel.
 
 ![Entrée du jour 7 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/07_maitre_gist.webp){: .img-center loading=lazy }
 
@@ -85,7 +85,7 @@ Ne cherche pas plus loin: le suspect est parmi ceux-là !
 
 Tu kiffes te casser la tête avec tes données et tes outils ? Tu seras fan du RUGISCUBE !
 
-Bientôt en boutique 😉
+Bientôt en boutique :wink:
 
 ![Entrée du jour 10 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/10_rugiscube.webp){: .img-center loading=lazy }
 
@@ -93,7 +93,7 @@ Bientôt en boutique 😉
 
 « Hey yo Double-Jay, c'est X to the Y, mate ta tire mon pote, ta tire est dans un état délabreux, même un shapefile ne voudrait pas s'y asseoir. On va y mettre des widgets QML et des écrans 11 pouces dans les portières. Aujourd'hui, on va tuner ta qaisse ! »
 
-L'occasion de se faire la main sur du QML et les possibilités de customisation sur QGIS 4 ? 🤔
+L'occasion de se faire la main sur du QML et les possibilités de customisation sur QGIS 4 ? :thinking:
 
 ![Entrée du jour 11 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/11_pimp_my_georide.webp){: .img-center loading=lazy }
 
@@ -101,7 +101,7 @@ L'occasion de se faire la main sur du QML et les possibilités de customisation 
 
 Essayez donc dans votre browser, c’est pas du mytho !
 
-👉 <http://géomachin.fr> 👈  (géomachin.fr en http) 👀
+:point_right: <http://géomachin.fr> :point_left:  (géomachin.fr en http) 👀
 
 ![Entrée du jour 12 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/12_geomachin.webp){: .img-center loading=lazy }
 
@@ -109,7 +109,7 @@ Essayez donc dans votre browser, c’est pas du mytho !
 
 ## Jour 14
 
-Geotribu t’aide à concocter ta liste de Noël 🎁 !
+Geotribu t’aide à concocter ta liste de Noël :gift: !
 
 Ne rate pas la boite de jeu Raster Quizz. (Inclus le Tiff de la mort)
 
