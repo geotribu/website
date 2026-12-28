@@ -24,7 +24,7 @@ tags:
 
 ## Jour 1
 
-Ouverture d'une nouvelle édition du Qalendrier, , toujours empreinte de bonne foi bien sûr :stuck_out_tongue:
+Ouverture d'une nouvelle édition du Qalendrier, toujours empreinte de bonne foi bien sûr :stuck_out_tongue:
 
 Crédits à [`@gee`](https://mapstodon.space/@gee@framapiaf.org) et les [framamèmes](https://framamemes.org/) :ok_hand:
 
@@ -107,6 +107,8 @@ Essayez donc dans votre browser, c’est pas du mytho !
 
 ## Jour 13
 
+:zzz:
+
 ## Jour 14
 
 Geotribu t’aide à concocter ta liste de Noël :gift: !
@@ -114,6 +116,79 @@ Geotribu t’aide à concocter ta liste de Noël :gift: !
 Ne rate pas la boite de jeu Raster Quizz. (Inclus le Tiff de la mort)
 
 ![Entrée du jour 14 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/14_raster_quizz.webp){: .img-center loading=lazy }
+
+## Jour 15
+
+Aujourd'hui Topo50, avec cette chanson à succès, indéboulonnable:
+
+:notes: Ooh Shapefile of my heart !
+
+![Entrée du jour 15 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/15_shp_of_my_heart_sting.webp){: .img-center loading=lazy }
+
+## Jour 16
+
+T'as mal au dos ?  
+Vas voir l'OSTéo !
+
+:wink: Un clin d’œil amical aux vertus thérapeutiques de la fondation OSGeo promotrice du Logiciel Libre et Opensource pour le géospatial, et [ses nombreux chapitres locaux](https://wiki.osgeo.org/wiki/Local_Chapters) !
+
+![Entrée du jour 16 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/16_OSTeo-fr.webp){: .img-center loading=lazy }
+
+## Jour 17
+
+St_PosezVous dans canap’ et sortez vos St_PopCorn :popcorn: !  
+Ce soir c’est St_Transform(gizmo) :movie_camera:
+
+![Entrée du jour 17 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/17_postgizmo.webp){: .img-center loading=lazy }
+
+## Jour 18
+
+Jeune sigiste aimant liberté et nature vend geo-véhicule tout-terrain, qamping-qar multiplace avec moteur 3D. Extension nuit et couchette, extension cuisine, pas d'extension pour shapefiles et fichiers associés. Dispo ASAP. Faire offre en MP.
+
+![Entrée du jour 18 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/18_qamping_qar.webp){: .img-center loading=lazy }
+
+## Jour 19
+
+« Seul dans un New York dévasté par un virus, plus précisément une vulnérabilité CVE avec un score de 9.8 sur l'échelle CVSS, un chercheur immunisé, traqué par des mutants de fichiers shapefiles qui se démultiplient, tente de découvrir un géo-remède. »
+
+:camera: Titre: Je suis une étiquette  
+:performing_arts: Casting: Widget Smooth, Scarlett Géohansson, Clint Est-Ouest  
+:money_with_wings: Budget: environ 6 minutes dans le composer de QGIS  
+:spiral_calendar: Sortie en salles: aujourd'hui
+
+![Entrée du jour 19 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/19_je_suis_une_etiquette.webp){: .img-center loading=lazy }
+
+## Jour 20
+
+Voici la gourde de la géomaticienne et du géomaticien, pour s’hydrater en continu et rester flex sur les appuis 🌊
+
+Une entrée proposée par [Xavier T.](../../team/xavier-thauvin.md)
+
+![Entrée du jour 20 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/20_geogourde.webp){: .img-center loading=lazy }
+
+## Jour 21
+
+:cold_face: À la glace à la glace, c'est QGIS qui passe !
+
+![Entrée du jour 21 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/21_mr_qreeze.webp){: .img-center loading=lazy }
+
+## Jour 22
+
+Gast :pancakes: ! Passez donc goûter les nouvelles Qrêpes avec un coup de cid’ :apple:
+
+![Entrée du jour 22 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/22_qreperie.webp){: .img-center loading=lazy }
+
+## Jour 23
+
+Dans la boîte aujourd'hui: [notre plugin QChat](https://plugins.qgis.org/plugins/qchat/), un concentré de plugin qui peut se conserver dans la cave.
+
+![Entrée du jour 23 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/23_qchat_qonserve.webp){: .img-center loading=lazy }
+
+## Jour 24
+
+Ready ? | Press Run... | BUFFER :joystick:
+
+![Entrée du jour 24 du Qalendrier 2026 de Geotribu](https://cdn.geotribu.fr/img/articles-blog-rdp/articles/2026/qalendrier_2026/24_teqqen.webp){: .img-center loading=lazy }
 
 ----
 
