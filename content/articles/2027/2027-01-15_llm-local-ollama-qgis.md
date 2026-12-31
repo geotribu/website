@@ -119,7 +119,7 @@ ss -tlnp | grep 11434
 lsof -i :11434
 ```
 
-4. **Test réel réseau coupé** : désactiver le Wi-Fi ou débrancher le câble Ethernet, puis lancer une requête depuis la console Python de QGIS. Si le script répond sans erreur, aucune dépendance externe n'est cachée dans la chaîne.
+1. **Test réel réseau coupé** : désactiver le Wi-Fi ou débrancher le câble Ethernet, puis lancer une requête depuis la console Python de QGIS. Si le script répond sans erreur, aucune dépendance externe n'est cachée dans la chaîne.
 
 ## En résumé
 
